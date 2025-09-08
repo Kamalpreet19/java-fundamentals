@@ -2,11 +2,21 @@
 public class eleventh {
     public static void main(String[] args) {
 
-        char ch = 'K';
-        System.out.println("char value: " + ch);
+        char c='a';
+        System.out.println(c);
+        System.out.println("size of char is 2 byte");
 
-        String str = "Hello World";
-        System.out.println("String value: " + str);
+        String s="kamal";
+        System.out.println(s);
+        System.out.println("length of string is " +s.length() );
+
+        char c1='A';
+        char c2='B';
+        System.out.println(c1+c2);
+
+        String s1="A";
+        String s2="B";
+        System.out.println(s1+s2);
     }
 }
 
